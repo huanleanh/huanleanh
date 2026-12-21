@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="Pascal IDE typing and running Hello World">
+<style>
+text{font-family:'Courier New',Courier,'DejaVu Sans Mono',monospace;font-size:17px;white-space:pre;dominant-baseline:alphabetic}
+.blink{animation:blink 1s step-end infinite}
+@keyframes blink{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+@keyframes hlCompile{0%{opacity:0} 51.765%{opacity:1} 55.882%{opacity:0} 100%{opacity:0}}
+.hlCompile{opacity:0;animation:hlCompile 17.0s step-end infinite}
+@keyframes hlRun{0%{opacity:0} 71.176%{opacity:1} 75.294%{opacity:0} 100%{opacity:0}}
+.hlRun{opacity:0;animation:hlRun 17.0s step-end infinite}
+@keyframes type0{0%{transform:translateX(0)} 4.706%{transform:translateX(0);animation-timing-function:steps(14,end)} 10.471%{transform:translateX(140px)} 100%{transform:translateX(140px)}}
+.type0{animation:type0 17.0s linear infinite}
+@keyframes cur0{0%{opacity:0} 0.000%{opacity:1} 12.529%{opacity:0} 100%{opacity:0}}
+.cur0{opacity:0;animation:cur0 17.0s step-end infinite}
+@keyframes type1{0%{transform:translateX(0)} 12.529%{transform:translateX(0);animation-timing-function:steps(5,end)} 14.588%{transform:translateX(50px)} 100%{transform:translateX(50px)}}
+.type1{animation:type1 17.0s linear infinite}
+@keyframes cur1{0%{opacity:0} 12.529%{opacity:1} 16.647%{opacity:0} 100%{opacity:0}}
+.cur1{opacity:0;animation:cur1 17.0s step-end infinite}
+@keyframes type2{0%{transform:translateX(0)} 16.647%{transform:translateX(0);animation-timing-function:steps(27,end)} 27.765%{transform:translateX(270px)} 100%{transform:translateX(270px)}}
+.type2{animation:type2 17.0s linear infinite}
+@keyframes cur2{0%{opacity:0} 16.647%{opacity:1} 29.824%{opacity:0} 100%{opacity:0}}
+.cur2{opacity:0;animation:cur2 17.0s step-end infinite}
+@keyframes type3{0%{transform:translateX(0)} 29.824%{transform:translateX(0);animation-timing-function:steps(35,end)} 44.235%{transform:translateX(350px)} 100%{transform:translateX(350px)}}
+.type3{animation:type3 17.0s linear infinite}
+@keyframes cur3{0%{opacity:0} 29.824%{opacity:1} 46.294%{opacity:0} 100%{opacity:0}}
+.cur3{opacity:0;animation:cur3 17.0s step-end infinite}
+@keyframes type4{0%{transform:translateX(0)} 46.294%{transform:translateX(0);animation-timing-function:steps(4,end)} 47.941%{transform:translateX(40px)} 100%{transform:translateX(40px)}}
+.type4{animation:type4 17.0s linear infinite}
+@keyframes cur4{0%{opacity:0} 46.294%{opacity:1} 55.882%{opacity:0} 100%{opacity:0}}
+.cur4{opacity:0;animation:cur4 17.0s step-end infinite}
+@keyframes dlg{0%{opacity:0} 55.882%{opacity:1} 75.294%{opacity:0} 100%{opacity:0}}
+.dlg{opacity:0;animation:dlg 17.0s step-end infinite}
+@keyframes dlgwork{0%{opacity:0} 55.882%{opacity:1} 62.941%{opacity:0} 100%{opacity:0}}
+.dlgwork{opacity:0;animation:dlgwork 17.0s step-end infinite}
+@keyframes dlgdone{0%{opacity:0} 62.941%{opacity:1} 75.294%{opacity:0} 100%{opacity:0}}
+.dlgdone{opacity:0;animation:dlgdone 17.0s step-end infinite}
+@keyframes run{0%{opacity:0} 75.294%{opacity:1} 97.647%{opacity:0} 100%{opacity:0}}
+.run{opacity:0;animation:run 17.0s step-end infinite}
+@keyframes out1{0%{opacity:0} 78.824%{opacity:1} 97.647%{opacity:0} 100%{opacity:0}}
+.out1{opacity:0;animation:out1 17.0s step-end infinite}
+@keyframes out2{0%{opacity:0} 81.765%{opacity:1} 97.647%{opacity:0} 100%{opacity:0}}
+.out2{opacity:0;animation:out2 17.0s step-end infinite}
+@keyframes prompt{0%{opacity:0} 85.294%{opacity:1} 97.647%{opacity:0} 100%{opacity:0}}
+.prompt{opacity:0;animation:prompt 17.0s step-end infinite}
+</style>
+<rect width="860" height="480" fill="#0000AA"/>
+<rect width="860" height="26" fill="#AAAAAA"/>
+<text x="20" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">F</text>
+<text x="30" y="19" fill="#000000" textLength="30" lengthAdjust="spacingAndGlyphs">ile</text>
+<text x="90" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">E</text>
+<text x="100" y="19" fill="#000000" textLength="30" lengthAdjust="spacingAndGlyphs">dit</text>
+<text x="160" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">S</text>
+<text x="170" y="19" fill="#000000" textLength="50" lengthAdjust="spacingAndGlyphs">earch</text>
+<text x="250" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">R</text>
+<text x="260" y="19" fill="#000000" textLength="20" lengthAdjust="spacingAndGlyphs">un</text>
+<text x="310" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">C</text>
+<text x="320" y="19" fill="#000000" textLength="60" lengthAdjust="spacingAndGlyphs">ompile</text>
+<text x="410" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">D</text>
+<text x="420" y="19" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">ebug</text>
+<text x="490" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">T</text>
+<text x="500" y="19" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">ools</text>
+<text x="570" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">O</text>
+<text x="580" y="19" fill="#000000" textLength="60" lengthAdjust="spacingAndGlyphs">ptions</text>
+<text x="670" y="19" fill="#AA0000" textLength="10" lengthAdjust="spacingAndGlyphs">H</text>
+<text x="680" y="19" fill="#000000" textLength="30" lengthAdjust="spacingAndGlyphs">elp</text>
+<g class="hlCompile"><rect x="300" y="0" width="90" height="26" fill="#00AA00"/><text x="310" y="19" fill="#000000" textLength="70" lengthAdjust="spacingAndGlyphs">Compile</text></g>
+<g class="hlRun"><rect x="240" y="0" width="50" height="26" fill="#00AA00"/><text x="250" y="19" fill="#000000" textLength="30" lengthAdjust="spacingAndGlyphs">Run</text></g>
+<rect x="12" y="40" width="836" height="398" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="17" y="45" width="826" height="388" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="375" y="32" width="110" height="22" fill="#0000AA"/>
+<text x="375" y="49" fill="#FFFFFF" textLength="110" lengthAdjust="spacingAndGlyphs"> HELLO.PAS </text>
+<rect x="28" y="36" width="20" height="14" fill="#0000AA"/>
+<text x="28" y="48" fill="#00AA00" textLength="30" lengthAdjust="spacingAndGlyphs">[■]</text>
+<rect x="802" y="36" width="34" height="14" fill="#0000AA"/>
+<text x="802" y="48" fill="#00AA00" textLength="30" lengthAdjust="spacingAndGlyphs">[↑]</text>
+<text x="44" y="82" textLength="140" lengthAdjust="spacingAndGlyphs"><tspan fill="#FFFFFF">program </tspan><tspan fill="#FFFF55">Hello;</tspan></text>
+<rect class="type0" x="44" y="65" width="150" height="26" fill="#0000AA"/>
+<g class="cur0"><g class="blink"><rect class="type0" x="44" y="85" width="10" height="3" fill="#FFFF55"/></g></g>
+<text x="44" y="108" textLength="50" lengthAdjust="spacingAndGlyphs"><tspan fill="#FFFFFF">begin</tspan></text>
+<rect class="type1" x="44" y="91" width="60" height="26" fill="#0000AA"/>
+<g class="cur1"><g class="blink"><rect class="type1" x="44" y="111" width="10" height="3" fill="#FFFF55"/></g></g>
+<text x="44" y="134" textLength="270" lengthAdjust="spacingAndGlyphs"><tspan fill="#FFFF55">  WriteLn(</tspan><tspan fill="#55FFFF">&#x27;Hello, World!&#x27;</tspan><tspan fill="#FFFF55">);</tspan></text>
+<rect class="type2" x="44" y="117" width="280" height="26" fill="#0000AA"/>
+<g class="cur2"><g class="blink"><rect class="type2" x="44" y="137" width="10" height="3" fill="#FFFF55"/></g></g>
+<text x="44" y="160" textLength="350" lengthAdjust="spacingAndGlyphs"><tspan fill="#FFFF55">  WriteLn(</tspan><tspan fill="#55FFFF">&#x27;I&#x27;&#x27;m an iOS Developer&#x27;</tspan><tspan fill="#FFFF55">);</tspan></text>
+<rect class="type3" x="44" y="143" width="360" height="26" fill="#0000AA"/>
+<g class="cur3"><g class="blink"><rect class="type3" x="44" y="163" width="10" height="3" fill="#FFFF55"/></g></g>
+<text x="44" y="186" textLength="40" lengthAdjust="spacingAndGlyphs"><tspan fill="#FFFFFF">end</tspan><tspan fill="#FFFF55">.</tspan></text>
+<rect class="type4" x="44" y="169" width="50" height="26" fill="#0000AA"/>
+<g class="cur4"><g class="blink"><rect class="type4" x="44" y="189" width="10" height="3" fill="#FFFF55"/></g></g>
+<rect y="454" width="860" height="26" fill="#AAAAAA"/>
+<text x="20" y="472" fill="#AA0000" textLength="20" lengthAdjust="spacingAndGlyphs">F1</text>
+<text x="50" y="472" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">Help</text>
+<text x="110" y="472" fill="#AA0000" textLength="20" lengthAdjust="spacingAndGlyphs">F2</text>
+<text x="140" y="472" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">Save</text>
+<text x="200" y="472" fill="#AA0000" textLength="20" lengthAdjust="spacingAndGlyphs">F3</text>
+<text x="230" y="472" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">Open</text>
+<text x="290" y="472" fill="#AA0000" textLength="60" lengthAdjust="spacingAndGlyphs">Alt+F9</text>
+<text x="360" y="472" fill="#000000" textLength="70" lengthAdjust="spacingAndGlyphs">Compile</text>
+<text x="450" y="472" fill="#AA0000" textLength="70" lengthAdjust="spacingAndGlyphs">Ctrl+F9</text>
+<text x="530" y="472" fill="#000000" textLength="30" lengthAdjust="spacingAndGlyphs">Run</text>
+<text x="580" y="472" fill="#AA0000" textLength="50" lengthAdjust="spacingAndGlyphs">Alt+X</text>
+<text x="640" y="472" fill="#000000" textLength="40" lengthAdjust="spacingAndGlyphs">Exit</text>
+<g class="dlg"><rect x="222" y="130" width="440" height="210" fill="#000000"/><rect x="210" y="120" width="440" height="210" fill="#AAAAAA"/><rect x="218" y="130" width="424" height="190" fill="none" stroke="#FFFFFF" stroke-width="2"/><rect x="370" y="120" width="120" height="22" fill="#AAAAAA"/><text x="375" y="137" fill="#FFFFFF" textLength="110" lengthAdjust="spacingAndGlyphs"> Compiling </text><text x="240" y="172" fill="#000000" textLength="200" lengthAdjust="spacingAndGlyphs">Main file: HELLO.PAS</text><text x="240" y="226" fill="#000000" textLength="190" lengthAdjust="spacingAndGlyphs">Destination: Memory</text><text x="240" y="252" fill="#000000" textLength="190" lengthAdjust="spacingAndGlyphs">Total lines:      5</text><g class="dlgwork"><text x="240" y="198" fill="#000000" textLength="200" lengthAdjust="spacingAndGlyphs">Compiling: HELLO.PAS</text></g><g class="dlgdone"><text x="240" y="198" fill="#000000" textLength="160" lengthAdjust="spacingAndGlyphs">Compiling: Done.</text></g><g class="dlgdone"><g class="blink"><text x="282" y="296" fill="#AA0000" textLength="220" lengthAdjust="spacingAndGlyphs">Success: Press any key</text></g></g></g>
+<g class="run"><rect width="860" height="480" fill="#000000"/><text x="20" y="32" fill="#C0C0C0" textLength="280" lengthAdjust="spacingAndGlyphs">Pascal Compiler  Version 7.0</text><text x="20" y="58" fill="#C0C0C0" textLength="170" lengthAdjust="spacingAndGlyphs">C:\DEV&gt; HELLO.EXE</text><g class="out1"><text x="20" y="84" fill="#FFFFFF" textLength="130" lengthAdjust="spacingAndGlyphs">Hello, World!</text></g><g class="out2"><text x="20" y="110" fill="#FFFFFF" textLength="200" lengthAdjust="spacingAndGlyphs">I&#x27;m an iOS Developer</text></g><g class="prompt"><text x="20" y="162" fill="#C0C0C0" textLength="70" lengthAdjust="spacingAndGlyphs">C:\DEV&gt;</text><g class="blink"><rect x="100" y="165" width="10" height="3" fill="#C0C0C0"/></g></g></g>
+</svg>

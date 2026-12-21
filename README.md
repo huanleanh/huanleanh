@@ -1,8 +1,5 @@
-
 <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&size=45&duration=1000&pause=3000&color=F75656&background=38D4ED00&width=650&height=120&lines=Huan+Le+A.!+++++Hollaaaa!!!+;Swift+%7C+iOS+Developer">
- 
-  </a>
+  <img src="./pascal-hello.svg" alt="Pascal IDE typing, compiling and running Hello World" width="100%">
 </p>
 
 
